@@ -97,7 +97,9 @@ configure_prompt() {
             # PROMPT=$'%n@%m %1~ %# '
             # PROMPT=$'[%n@%m %1~]%(#.#.$) '
             # PROMPT=$'[%n@%F{cyan}%m%F{reset} %1~]%(#.#.$) '
-            PROMPT=$'[%n@%F{blue}%m%F{reset} %1~]%(#.#.$) '
+	    # PROMPT=$'[%n@%F{blue}%m%F{reset} %1~]%(#.#.$) '
+	    # PROMPT=$'[%n@%B%F{208}%m%f%b %1~]%(#.#.$) '
+	    PROMPT=$'[%n@%F{red}%m%F{reset} %1~]%(#.#.$) '
             RPROMPT=
             ;;
         minimal)
@@ -125,7 +127,7 @@ esac
 # enable color support of ls, less and man, and also add handy aliases
 [[ -n $LS_COLORS ]] && export LS_COLORS="$LS_COLORS:ow=30;44:" # fix ls color for folders with 777 permissions
 
-alias ls='ls --color=always -F'
+alias ls='ls -pH'
 alias grep='grep --color=auto'
 alias diff='diff --color=auto'
 (( $+commands[ip] )) && alias ip='ip --color=auto'
@@ -151,7 +153,6 @@ export GCC_COLORS='error=01;31:warning=01;35:note=01;36:caret=01;32:locus=01:quo
 # some more ls aliases
 alias ll='ls -lh'
 alias la='ls -A'
-alias l='ls -CF'
 
 # custom functions and aliases
 alias w="watch -t -n 1"                                                       # quick watch
