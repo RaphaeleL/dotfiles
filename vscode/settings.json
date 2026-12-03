@@ -3,7 +3,6 @@
     "http.proxySupport": "on",
     "http.proxyStrictSSL": false,
     "http.proxyAuthorization": null,
-    // "http.proxy": "http://campus-proxy.rz.bankenit.de:8080",
     "http.proxy": "http://campus-pilot-proxy.rz.bankenit.de:8080",
     "https.proxy": "http://campus-pilot-proxy.rz.bankenit.de:8080",
     "http.noProxy": [
@@ -44,6 +43,9 @@
     "editor.hover.enabled": "on",
     "editor.formatOnPaste": false,
     "editor.formatOnType": false,
+    "editor.glyphMargin": true,
+    "editor.folding": false,
+    // Files
     "files.trimTrailingWhitespace": false,
     "files.trimFinalNewlines": false,
     // Git
@@ -64,10 +66,16 @@
     "window.autoDetectColorScheme": true,
     // Workbench
     "workbench.tips.enabled": false,
-    "workbench.colorTheme": "Light Modern",
-    "workbench.preferredDarkColorTheme": "Dark 2026",
     "workbench.editor.enablePreview": false,
     "workbench.statusBar.visible": false,
+    "workbench.preferredLightColorTheme": "Dark Modern",
+    "workbench.preferredDarkColorTheme": "Dark Modern",
+    "workbench.activityBar.location": "top",
+    "workbench.tree.enableStickyScroll": false,
+    "workbench.browser.showInTitleBar": false,
+    "workbench.iconTheme": null,
+    "workbench.editor.tabSizing": "shrink",
+    "workbench.startupEditor": "none",
     // Files
     "files.insertFinalNewline": true,
     "files.autoSave": "afterDelay",
@@ -100,6 +108,11 @@
     "terminal.integrated.smoothScrolling": true,
     "terminal.integrated.cursorBlinking": true,
     "terminal.integrated.defaultProfile.osx": "zsh",
+    // Extensions
+    "extensions.ignoreRecommendations": true,
+    "extensions.experimental.affinity": {
+        "vscodevim.vim": 1
+    },
     // Vim
     "vim.easymotion": true,
     "vim.incsearch": true,
@@ -128,25 +141,13 @@
         "<C-w>": false,
         "<C-r>": false
     },
-    "extensions.experimental.affinity": {
-        "vscodevim.vim": 1
-    },
     // Misc.
-    "update.mode": "none",
     "diffEditor.ignoreTrimWhitespace": false,
     "[markdown]": {
         "editor.formatOnSave": true,
         "editor.formatOnPaste": true
     },
     "debug.onTaskErrors": "showErrors",
-    "extensions.ignoreRecommendations": true,
-    "workbench.activityBar.location": "top",
-    "workbench.tree.enableStickyScroll": false,
-    "workbench.browser.showInTitleBar": false,
-    "workbench.iconTheme": null,
-    "editor.glyphMargin": true,
-    "workbench.preferredLightColorTheme": "Visual Studio Dark",
-    "editor.folding": false,
     "breadcrumbs.enabled": false,
-    "workbench.editor.tabSizing": "shrink"
+    "update.mode": "none",
 }
