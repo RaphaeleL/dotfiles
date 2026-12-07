@@ -155,7 +155,7 @@ alias ll='ls -lh'
 alias la='ls -A'
 
 # custom functions and aliases
-alias w="watch -t -n 1"                                                       # quick watch
+alias w="watch -c -t -n 1"                                                       # quick watch
 alias remove="shred -fuz -n 3"                                                # absolutely remove everything
 path() { print -l $path }                                                     # pretty print path
 sizes() { du -sh ./*(N) | sort -h }                                           # get the sizes
